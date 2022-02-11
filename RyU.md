@@ -1,6 +1,6 @@
 # Hello, World!
 
-RyU is a powerful framework written in JavaScript. Lightweight, Feature-rich, and Efficient. Using Node.js and Discord.js.
+RyU is a powerful framework written in JavaScript. Lightweight, Feature-rich, and Efficient.
 
 ## What is Node.JS
 
