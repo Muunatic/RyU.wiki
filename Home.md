@@ -4,7 +4,7 @@
 <p align="center">
 
 <h1 align="center">RyU</h1>
-<p align="center"><b>Discord Framework dengan Commands Handler, Music Player, dan Corona Tracker.</b></p>
+<p align="center"><b>Powerful Discord Client written in JavaScript. Lightweight, Efficient, Feature-rich.</b></p>
 
 
 # Basic
