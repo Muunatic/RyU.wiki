@@ -1,7 +1,7 @@
 ## Tools
 ```
-Node.js : v16.13.1
-NPM : v8.1.2
+Node.js : v16.14.0
+NPM : v8.3.1
 Visual Studio Code : v1.63.2
 ```
 ## Package
@@ -21,7 +21,6 @@ moment
 moment-timezone
 ms
 node-osu
-novelcovid
 stringor
 weather-js
 ytdl-core
