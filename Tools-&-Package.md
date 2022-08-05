@@ -2,7 +2,6 @@
 ```
 Node.js : v16.14.2
 NPM : v8.5.0
-Visual Studio Code : v1.63.2
 ```
 ## Package
 ```
@@ -15,6 +14,7 @@ discord-giveaways
 discord-player
 discord.js
 dotenv
+eslint
 ffmpeg
 mal-scraper
 moment
