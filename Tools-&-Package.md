@@ -1,27 +1,23 @@
 ## Tools
 ```
-Node.js : v16.14.2
-NPM : v8.5.0
+Node.js : v16.19.0
+NPM : v8.19.3
 ```
 ## Package
 ```
 @discordjs/builders
-@discordjs/opus
 @discordjs/rest
-@discordjs/voice
+cpu-stat
 discord-api-types
 discord-giveaways
-discord-player
 discord.js
 dotenv
 eslint
-ffmpeg
+genshin-db
 mal-scraper
 moment
 moment-timezone
 ms
 node-osu
-stringor
 weather-js
-ytdl-core
 ```
