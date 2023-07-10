@@ -19,5 +19,4 @@ moment
 moment-timezone
 ms
 node-osu
-weather-js
 ```
